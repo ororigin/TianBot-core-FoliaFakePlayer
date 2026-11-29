@@ -2,6 +2,8 @@
 
 # 假人名称前缀
 bot:
+  # 召唤假人时默认启用 ghostmode（隐藏，不加入 PlayerList）
+  default-ghostmode: true
   name-prefix: "[假人]"
   #定期假人数据保存间隔
   auto-save-interval-seconds: 300

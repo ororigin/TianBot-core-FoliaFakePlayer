@@ -35,7 +35,8 @@ public class TianBotServiceImpl implements TianBotApi {
 
     @Override
     public CompletableFuture<BotHandle> spawnBot(String name) {
-        return spawnBot(name, "127.0.0.1", 25565, false);
+        boolean ghost = TianBotPlugin.instance.getConfig().getBoolean("bot.default-ghostmode", true);
+        return spawnBot(name, "127.0.0.1", 25565, ghost);
     }
 
     @Override

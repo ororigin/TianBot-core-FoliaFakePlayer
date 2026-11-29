@@ -225,6 +225,9 @@ public void onBotQuit(BotQuitEvent event) {
 
 ```yaml
 bot:
+  # 命令召唤及 spawnBot(name) 默认启用 ghostmode；false 为可见模式
+  # 显式传入 ghost 参数的 API 调用不受此项影响
+  default-ghostmode: true
   name-prefix: "[假人]"       # 假人显示名前缀
   # ghost（不可见）假人的定期存档间隔，单位秒；<= 0 表示关闭
   # 可见假人由服务端自行保存，不受此项影响
