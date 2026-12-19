@@ -2,7 +2,7 @@
 
 [简体中文](README_ZH.md) · **English**
 
-TianBot-core brings Carpet-style fake players to **Lophine 26.3**, a Folia-based Minecraft server. Each bot is a Minecraft `ServerPlayer` with a simulated network connection. You can control it with `/player`, replay JSON scripts, or integrate it into another Bukkit plugin.
+TianBot-core brings Carpet-style fake players to **Folia 26.2+** (only folia or its forks support). Each bot is a Minecraft `ServerPlayer` with a simulated network connection. You can control it with `/player`, replay JSON scripts, or integrate it into another Bukkit plugin.
 
 ## Quick start
 
