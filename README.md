@@ -1,6 +1,8 @@
 > 本文档是咱偷懒完全由AI写的，有疏漏请见谅（
 # TianBot-core
 
+**简体中文** · [English](README_EN.md)
+
 针对 **Lophine 26.3** 的假人（Fake Player）插件 —— Carpet 假人功能在 Folia 服务端上的插件移植。
 
 在 Folia 的线程化区域体系下，通过伪造网络连接直接构造 `ServerPlayer` 生成假人，提供完整的
